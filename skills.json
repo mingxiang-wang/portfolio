@@ -1,0 +1,54 @@
+{
+  "techSkills": [
+    {
+      "name": "HTML5",
+      "pct": 70,
+      "label": "練習中 70%",
+      "color": "bg-success"
+    },
+    {
+      "name": "C++",
+      "pct": 80,
+      "label": "努力中 80%",
+      "color": "bg-info"
+    },
+    {
+      "name": "Python",
+      "pct": 50,
+      "label": "會一點 50%",
+      "color": "bg-primary"
+    },
+    {
+      "name": "Computer Science",
+      "pct": 80,
+      "label": "精熟 80%",
+      "color": "bg-secondary"
+    }
+  ],
+  "lifeSkills": [
+    {
+      "name": "彈吉他",
+      "pct": 80,
+      "label": "熟悉中 80%",
+      "color": "bg-success"
+    },
+    {
+      "name": "Unity",
+      "pct": 30,
+      "label": "練習中 30%",
+      "color": "bg-warning"
+    },
+    {
+      "name": "理財",
+      "pct": 40,
+      "label": "再加油 40%",
+      "color": "bg-success"
+    },
+    {
+      "name": "煮飯",
+      "pct": 45,
+      "label": "入門中 45%",
+      "color": "bg-info"
+    }
+  ]
+}
